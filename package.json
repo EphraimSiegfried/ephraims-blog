@@ -20,7 +20,7 @@
   "devDependencies": {
     "@content-collections/core": "^0.15.6",
     "@content-collections/mdx": "^0.2.2",
-    "@content-collections/next": "^0.2.12",
+    "@content-collections/next": "^0.2.13",
     "@tailwindcss/postcss": "^4",
     "@tailwindcss/typography": "^0.5.20",
     "@types/node": "^25",
